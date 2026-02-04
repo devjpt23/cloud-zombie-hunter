@@ -1,5 +1,6 @@
 import argparse
 import os
+from nava import play
 from dotenv import load_dotenv
 from langchain_anthropic import ChatAnthropic
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
@@ -40,6 +41,7 @@ def format_final_message(message) -> str:
 def main() -> None:
 
     print("Fetching data from cloud...")
+    play("fetchingData.wav")
     
     
     load_dotenv()
