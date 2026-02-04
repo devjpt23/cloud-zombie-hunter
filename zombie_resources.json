@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-02-04T12:00:00Z",
+  "account_id": "demo-acct-001",
+  "region": "us-central-1",
+  "resources": [
+    {
+      "id": "vm-001",
+      "type": "vm",
+      "name": "payments-api-prod",
+      "state": "running",
+      "owner": "team-payments",
+      "created_at": "2025-11-20T09:12:00Z",
+      "last_activity_at": "2026-02-03T22:10:00Z",
+      "last_read_at": "2026-02-03T22:09:30Z",
+      "last_write_at": "2026-02-03T22:09:45Z",
+      "lifecycle": "stable",
+      "policy_exempt": true,
+      "tags": ["production", "critical"]
+    },
+    {
+      "id": "vm-002",
+      "type": "vm",
+      "name": "analytics-batch-dev",
+      "state": "running",
+      "owner": "team-analytics",
+      "created_at": "2025-07-01T08:00:00Z",
+      "last_activity_at": "2025-12-01T04:00:00Z",
+      "last_read_at": "2025-11-30T03:55:00Z",
+      "last_write_at": "2025-11-30T03:58:00Z",
+      "tags": ["dev", "batch"]
+    },
+    {
+      "id": "db-001",
+      "type": "database",
+      "name": "orders-db",
+      "state": "running",
+      "owner": "team-orders",
+      "created_at": "2025-10-14T15:45:00Z",
+      "last_activity_at": "2026-02-04T01:20:00Z",
+      "last_read_at": "2026-02-04T01:19:30Z",
+      "last_write_at": "2026-02-04T01:19:40Z",
+      "lifecycle": "stable",
+      "policy_exempt": true,
+      "tags": ["production", "pii"]
+    },
+    {
+      "id": "db-002",
+      "type": "database",
+      "name": "legacy-reporting",
+      "state": "running",
+      "owner": "team-finance",
+      "created_at": "2024-06-10T11:30:00Z",
+      "last_activity_at": "2025-09-15T18:00:00Z",
+      "last_read_at": "2025-09-10T12:00:00Z",
+      "last_write_at": "2025-09-10T12:30:00Z",
+      "tags": ["staging"]
+    },
+    {
+      "id": "storage-001",
+      "type": "storage",
+      "name": "logs-archive",
+      "state": "available",
+      "owner": "team-platform",
+      "created_at": "2023-05-01T00:00:00Z",
+      "last_activity_at": "2025-12-31T23:59:00Z",
+      "last_read_at": "2025-12-30T10:00:00Z",
+      "last_write_at": "2025-12-01T06:00:00Z",
+      "lifecycle": "stable",
+      "tags": ["archive"]
+    },
+    {
+      "id": "vm-003",
+      "type": "vm",
+      "name": "qa-runner-1",
+      "state": "running",
+      "owner": "team-qa",
+      "created_at": "2025-12-20T10:10:00Z",
+      "last_activity_at": "2026-01-05T12:00:00Z",
+      "last_read_at": "2026-01-05T11:55:00Z",
+      "last_write_at": "2026-01-05T11:56:00Z",
+      "tags": ["qa", "ephemeral"]
+    },
+    {
+      "id": "queue-001",
+      "type": "queue",
+      "name": "events-dev",
+      "state": "running",
+      "owner": "team-devx",
+      "created_at": "2025-03-15T14:05:00Z",
+      "last_activity_at": "2025-03-20T08:30:00Z",
+      "last_read_at": "2025-03-20T08:29:00Z",
+      "last_write_at": "2025-03-20T08:29:30Z",
+      "tags": ["dev"]
+    },
+    {
+      "id": "vm-004",
+      "type": "vm",
+      "name": "marketing-dashboard",
+      "state": "stopped",
+      "owner": "team-marketing",
+      "created_at": "2025-08-02T09:00:00Z",
+      "last_activity_at": "2025-12-15T17:00:00Z",
+      "last_read_at": "2025-12-15T16:50:00Z",
+      "last_write_at": "2025-12-15T16:55:00Z",
+      "lifecycle": "stable",
+      "tags": ["staging"]
+    }
+  ]
+}
